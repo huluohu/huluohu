@@ -94,21 +94,21 @@ $ whoami
 <!-- 🤖 DYNAMIC:START -->
 ## 📡 仓库动态
 
-> 🤖 本区块由 GitHub Actions 每日自动更新 · 最后更新 2026-12-27 09:05 (UTC+8)
+> 🤖 本区块由 GitHub Actions 每日自动更新 · 最后更新 2026-12-28 09:05 (UTC+8)
 
 ### 🔨 活跃项目
 
 - **[Happy](https://github.com/huluohu/Happy)** · `Go` — Happy / 大喜（更新于 今天）
-- **[Raccoon](https://github.com/huluohu/Raccoon)** · `Go` · ⭐ 2 — 🦝 自托管多媒体下载中心：B站/YouTube/抖音等一键下载，扫码登录、格式转换、MCP/Telegram/快捷指令多端触达（更新于 3 天前）
-- **[Ottr](https://github.com/huluohu/Ottr)** · `TypeScript` · ⭐ 3 — 🦦 Ottr — a lightweight, open-source, AI-native server manager: SSH terminal, di…（更新于 5 天前）
-- **[global-deal-hunter-feed](https://github.com/huluohu/global-deal-hunter-feed)** · `Python` — GLOBAL DEAL HUNTER｜全球羊毛情报中心」的公开数据货架：deals.json 供自托管 Docker 看板拉取式同步，skill/ 是 age…（更新于 12 天前）
+- **[Raccoon](https://github.com/huluohu/Raccoon)** · `Go` · ⭐ 2 — 🦝 自托管多媒体下载中心：B站/YouTube/抖音等一键下载，扫码登录、格式转换、MCP/Telegram/快捷指令多端触达（更新于 4 天前）
+- **[Ottr](https://github.com/huluohu/Ottr)** · `TypeScript` · ⭐ 3 — 🦦 Ottr — a lightweight, open-source, AI-native server manager: SSH terminal, di…（更新于 6 天前）
+- **[global-deal-hunter-feed](https://github.com/huluohu/global-deal-hunter-feed)** · `Python` — GLOBAL DEAL HUNTER｜全球羊毛情报中心」的公开数据货架：deals.json 供自托管 Docker 看板拉取式同步，skill/ 是 age…（更新于 13 天前）
 - **[HawkSnap](https://github.com/huluohu/HawkSnap)** · `Rust` — 🦅 轻量到没有存在感的截屏 + 录屏工具：按下快捷键、框住、完事。区域/窗口截图、区域录屏、GIF、OCR、贴图、长截图、浏览器插件——纯本地，MIT（Tau…（更新于 2026-11-20）
 
 ### 🚀 最新发布
 
-- **[Raccoon · v1.0.29 · 渠道扩展第二批：腾讯视频免登录下载 + 视频号分享链接元数据](https://github.com/huluohu/Raccoon/releases/tag/v1.0.29)** — 3 天前
-- **[Ottr · v1.7.33](https://github.com/huluohu/Ottr/releases/tag/v1.7.33)** — 5 天前
-- **[Happy · Happy v0.1.3 · Linux 原生版](https://github.com/huluohu/Happy/releases/tag/v0.1.3)** — 5 天前
+- **[Happy · Happy v0.1.4](https://github.com/huluohu/Happy/releases/tag/v0.1.4)** — 今天
+- **[Raccoon · v1.0.29 · 渠道扩展第二批：腾讯视频免登录下载 + 视频号分享链接元数据](https://github.com/huluohu/Raccoon/releases/tag/v1.0.29)** — 4 天前
+- **[Ottr · v1.7.33](https://github.com/huluohu/Ottr/releases/tag/v1.7.33)** — 6 天前
 - **[HawkSnap · HawkSnap v1.2.0](https://github.com/huluohu/HawkSnap/releases/tag/v1.2.0)** — 2026-11-17
 - **[sidecar-monitor · v0.1.11](https://github.com/huluohu/sidecar-monitor/releases/tag/v0.1.11)** — 2026-09-22
 <!-- 🤖 DYNAMIC:END -->
