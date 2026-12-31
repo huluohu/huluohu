@@ -94,24 +94,24 @@ $ whoami
 <!-- 🤖 DYNAMIC:START -->
 ## 📡 仓库动态
 
-> 🤖 本区块由 GitHub Actions 每日自动更新 · 最后更新 2026-12-30 09:06 (UTC+8)
+> 🤖 本区块由 GitHub Actions 每日自动更新 · 最后更新 2026-12-31 09:05 (UTC+8)
 
 ### 🔨 活跃项目
 
+- 🆕 **[XingXing](https://github.com/huluohu/XingXing)** · `TypeScript` — （暂无描述）（更新于 今天）
 - **[Happy](https://github.com/huluohu/Happy)** · `Go` — 自托管服务器管理面板：反向代理与 HTTPS 证书、端口转发、DDNS、SMB/WebDAV 共享、网盘同步、远程开机，Docker / Linux / Op…（更新于 今天）
 - **[Raccoon](https://github.com/huluohu/Raccoon)** · `Go` · ⭐ 2 — 🦝 自托管多媒体下载中心：B站/YouTube/抖音等一键下载，扫码登录、格式转换、MCP/Telegram/快捷指令多端触达（更新于 今天）
-- 🆕 **[happy-vendor](https://github.com/huluohu/happy-vendor)** · `Shell` — QNAP QPKG vendor service scripts for Happy · 大喜（更新于 昨天）
-- **[Ottr](https://github.com/huluohu/Ottr)** · `TypeScript` · ⭐ 3 — 🦦 Ottr — a lightweight, open-source, AI-native server manager: SSH terminal, di…（更新于 8 天前）
-- **[global-deal-hunter-feed](https://github.com/huluohu/global-deal-hunter-feed)** · `Python` — GLOBAL DEAL HUNTER｜全球羊毛情报中心」的公开数据货架：deals.json 供自托管 Docker 看板拉取式同步，skill/ 是 age…（更新于 15 天前）
-- **[HawkSnap](https://github.com/huluohu/HawkSnap)** · `Rust` — 🦅 轻量到没有存在感的截屏 + 录屏工具：按下快捷键、框住、完事。区域/窗口截图、区域录屏、GIF、OCR、贴图、长截图、浏览器插件——纯本地，MIT（Tau…（更新于 2026-11-20）
+- 🆕 **[happy-vendor](https://github.com/huluohu/happy-vendor)** · `Shell` — QNAP QPKG vendor service scripts for Happy · 大喜（更新于 2 天前）
+- **[Ottr](https://github.com/huluohu/Ottr)** · `TypeScript` · ⭐ 3 — 🦦 Ottr — a lightweight, open-source, AI-native server manager: SSH terminal, di…（更新于 9 天前）
+- **[global-deal-hunter-feed](https://github.com/huluohu/global-deal-hunter-feed)** · `Python` — GLOBAL DEAL HUNTER｜全球羊毛情报中心」的公开数据货架：deals.json 供自托管 Docker 看板拉取式同步，skill/ 是 age…（更新于 16 天前）
 
 ### 🚀 最新发布
 
-- **[Happy · Happy v0.1.6](https://github.com/huluohu/Happy/releases/tag/v0.1.6)** — 今天
-- **[Raccoon · 镜像更新体积优化完成：日常升级 ~211MB → ~5MB](https://github.com/huluohu/Raccoon/releases/tag/v1.0.47)** — 今天
-- **[Ottr · v1.7.33](https://github.com/huluohu/Ottr/releases/tag/v1.7.33)** — 8 天前
+- **[XingXing · 狌狌 Xingxing v0.1.0](https://github.com/huluohu/XingXing/releases/tag/v0.1.0)** — 今天
+- **[Raccoon · 修正：公网地址的填写入口归位到设置页](https://github.com/huluohu/Raccoon/releases/tag/v1.0.48)** — 今天
+- **[Happy · Happy v0.1.6](https://github.com/huluohu/Happy/releases/tag/v0.1.6)** — 昨天
+- **[Ottr · v1.7.33](https://github.com/huluohu/Ottr/releases/tag/v1.7.33)** — 9 天前
 - **[HawkSnap · HawkSnap v1.2.0](https://github.com/huluohu/HawkSnap/releases/tag/v1.2.0)** — 2026-11-17
-- **[sidecar-monitor · v0.1.11](https://github.com/huluohu/sidecar-monitor/releases/tag/v0.1.11)** — 2026-09-22
 <!-- 🤖 DYNAMIC:END -->
 
 ---
