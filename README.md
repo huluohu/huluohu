@@ -94,23 +94,23 @@ $ whoami
 <!-- 🤖 DYNAMIC:START -->
 ## 📡 仓库动态
 
-> 🤖 本区块由 GitHub Actions 每日自动更新 · 最后更新 2027-01-01 09:05 (UTC+8)
+> 🤖 本区块由 GitHub Actions 每日自动更新 · 最后更新 2027-01-02 09:05 (UTC+8)
 
 ### 🔨 活跃项目
 
 - 🆕 **[XingXing](https://github.com/huluohu/XingXing)** · `TypeScript` — （暂无描述）（更新于 今天）
-- **[Raccoon](https://github.com/huluohu/Raccoon)** · `Go` · ⭐ 2 — 🦝 自托管多媒体下载中心：B站/YouTube/抖音等一键下载，扫码登录、格式转换、MCP/Telegram/快捷指令多端触达（更新于 今天）
-- **[Happy](https://github.com/huluohu/Happy)** · `Go` — 自托管服务器管理面板：反向代理与 HTTPS 证书、端口转发、DDNS、SMB/WebDAV 共享、网盘同步、远程开机，Docker / Linux / Op…（更新于 今天）
-- 🆕 **[happy-vendor](https://github.com/huluohu/happy-vendor)** · `Shell` — QNAP QPKG vendor service scripts for Happy · 大喜（更新于 3 天前）
-- **[Ottr](https://github.com/huluohu/Ottr)** · `TypeScript` · ⭐ 3 — 🦦 Ottr — a lightweight, open-source, AI-native server manager: SSH terminal, di…（更新于 10 天前）
-- **[global-deal-hunter-feed](https://github.com/huluohu/global-deal-hunter-feed)** · `Python` — GLOBAL DEAL HUNTER｜全球羊毛情报中心」的公开数据货架：deals.json 供自托管 Docker 看板拉取式同步，skill/ 是 age…（更新于 17 天前）
+- **[Raccoon](https://github.com/huluohu/Raccoon)** · `Go` · ⭐ 2 — 🦝 自托管多媒体下载中心：B站/YouTube/抖音等一键下载，扫码登录、格式转换、MCP/Telegram/快捷指令多端触达（更新于 昨天）
+- **[Happy](https://github.com/huluohu/Happy)** · `Go` — 自托管服务器管理面板：反向代理与 HTTPS 证书、端口转发、DDNS、SMB/WebDAV 共享、网盘同步、远程开机，Docker / Linux / Op…（更新于 昨天）
+- 🆕 **[happy-vendor](https://github.com/huluohu/happy-vendor)** · `Shell` — QNAP QPKG vendor service scripts for Happy · 大喜（更新于 4 天前）
+- **[Ottr](https://github.com/huluohu/Ottr)** · `TypeScript` · ⭐ 3 — 🦦 Ottr — a lightweight, open-source, AI-native server manager: SSH terminal, di…（更新于 11 天前）
+- **[global-deal-hunter-feed](https://github.com/huluohu/global-deal-hunter-feed)** · `Python` — GLOBAL DEAL HUNTER｜全球羊毛情报中心」的公开数据货架：deals.json 供自托管 Docker 看板拉取式同步，skill/ 是 age…（更新于 18 天前）
 
 ### 🚀 最新发布
 
-- **[XingXing · 狌狌 Xingxing v0.1.3](https://github.com/huluohu/XingXing/releases/tag/v0.1.3)** — 今天
-- **[Raccoon · 内部发布流水线优化（无功能变化）](https://github.com/huluohu/Raccoon/releases/tag/v1.0.58)** — 今天
-- **[Happy · Happy v0.1.6](https://github.com/huluohu/Happy/releases/tag/v0.1.6)** — 2 天前
-- **[Ottr · v1.7.33](https://github.com/huluohu/Ottr/releases/tag/v1.7.33)** — 10 天前
+- **[XingXing · 狌狌 Xingxing v0.1.5](https://github.com/huluohu/XingXing/releases/tag/v0.1.5)** — 今天
+- **[Raccoon · 内部发布流水线优化（无功能变化）](https://github.com/huluohu/Raccoon/releases/tag/v1.0.58)** — 昨天
+- **[Happy · Happy v0.1.6](https://github.com/huluohu/Happy/releases/tag/v0.1.6)** — 3 天前
+- **[Ottr · v1.7.33](https://github.com/huluohu/Ottr/releases/tag/v1.7.33)** — 11 天前
 - **[HawkSnap · HawkSnap v1.2.0](https://github.com/huluohu/HawkSnap/releases/tag/v1.2.0)** — 2026-11-17
 <!-- 🤖 DYNAMIC:END -->
 
